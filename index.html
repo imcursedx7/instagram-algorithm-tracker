@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Instagram Algorithm Tracker</title><link rel="stylesheet" href="style.css"></head>
+<body><main>
+<h1>📈 Instagram Algorithm Tracker</h1>
+<p class="sub">Track reels, train your feed, and grow with premium AI / tech / monetization content.</p>
+
+<section class="card"><h2>🎯 Feed Training</h2>
+<div class="cols"><div><h3>Interested</h3><ul id="yes"></ul></div>
+<div><h3>Not Interested</h3><ul id="no"></ul></div></div>
+<label><input type="checkbox" id="reset"> Reset suggested content done</label>
+<p id="trainScore"></p></section>
+
+<section class="card"><h2>➕ Add Reel</h2>
+<form id="form">
+<input name="title" placeholder="Reel title" required>
+<input name="views" type="number" min="0" placeholder="Views" required>
+<input name="likes" type="number" min="0" placeholder="Likes">
+<input name="comments" type="number" min="0" placeholder="Comments">
+<input name="shares" type="number" min="0" placeholder="Shares">
+<input name="watch" type="number" min="0" step="0.1" placeholder="Avg watch sec">
+<button>Add Reel</button></form></section>
+
+<section class="card"><h2>📊 Dashboard</h2><div id="stats" class="stats"></div>
+<div id="chart"></div><table><thead><tr><th>Reel</th><th>Views</th><th>Likes</th><th>Comments</th><th>Shares</th><th>Watch</th><th>Score</th><th></th></tr></thead>
+<tbody id="rows"></tbody></table></section>
+</main><script src="app.js"></script></body></html>
